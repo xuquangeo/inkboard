@@ -10,6 +10,18 @@ AI 时代，深度思考比多收集答案更重要。智慧白板是一块用�
 
 怎么用，看 [操作手册](docs/操作手册.md)。
 
+## 界面
+
+工具栏是真实界面。卡片盒、卡片和读书记录用的是不含私人白板内容的界面图。微信读书、得到大脑都在「输入源」里：划线进黄卡，想法进蓝卡，编号会挂成问题层级。
+
+![真实工具栏](docs/images/toolbar.png)
+
+![卡片盒](docs/images/boxes.png)
+
+![卡片和连线](docs/images/cards.png)
+
+![微信读书和得到大脑](docs/images/reading.png)
+
 ## 安装
 
 需要 DeepSeek Harness `0.2.2-rc.5`。
