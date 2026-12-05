@@ -306,11 +306,24 @@ window.__ModuleLoader__.load({
       fix: 'changelogKindFix',
       data: 'changelogKindData',
     }
-    const APP_VERSION = '1.0.59'
+    const APP_VERSION = '1.0.60'
     const SYS_CHANGELOG_BOARD = 'sys-changelog'
     const SYS_CHANGELOG_BOX = 'sys-changelog-box'
     const GETNOTE_MARK = 'data:image/png;base64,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'
     const CHANGELOG = [
+      {
+        when: '2026-12-05',
+        version: '1.0.60',
+        title: '标签、卡片库，以及从卡片拖出一行',
+        state: 'done',
+        kind: 'feature',
+        items: [
+          ['标签单独入口', '工具栏「标签」打开管理页。可以选已有标签或新建，也能分组。点一张卡片跳回白板，其他卡片淡 3 秒，点一下就消失。'],
+          ['卡片库', '卡片和卡片盒分开，并标出数量。灰底白卡片，点一张跳回它所在的白板。'],
+          ['卡片上拖出一行', '停在正文上，行首出现拖动手柄。拖出卡片会生成新卡片，原来那一行变成蓝色引用。'],
+          ['详情按按钮打开', '卡片右上角的按钮才打开右侧详情，可以铺开或收回。详情里也能加减标签。'],
+        ],
+      },
       {
         when: '2026-12-05',
         version: '1.0.59',
@@ -1521,6 +1534,35 @@ window.__ModuleLoader__.load({
       connectCreated: '已连接，继续选择起点',
       connectExists: '这两张卡片已经连过了',
       connectHint: '连线模式：点击起点卡片，再点终点卡片；也可以直接拖动卡片右侧圆点。Esc 退出',
+      openDetails: '打开详情',
+      expandDetails: '铺开详情',
+      dockDetails: '收到右侧',
+      tags: '标签',
+      tagHint: '给卡片加标签，按标签切换卡片',
+      tagFilterAll: '全部卡片',
+      tagAdd: '添加标签',
+      tagNew: '新建标签',
+      tagNewGroup: '新建分组',
+      tagManage: '管理标签',
+      tagEmpty: '还没有标签。新建一个，或在卡片上直接添加。',
+      tagGroupEmpty: '这个分组还没有标签',
+      tagUngrouped: '未分组',
+      tagRename: '改名',
+      tagDelete: '删除标签',
+      tagDeleteGroup: '删除分组',
+      tagDeleteConfirm: '删除这个标签？卡片还在，只是不再带它。',
+      tagName: '标签名',
+      tagGroupName: '分组名',
+      tagCards: '张卡片',
+      tagNameCol: '卡片',
+      tagBoardCol: '所在白板',
+      library: '卡片库',
+      libraryHint: '查看全部卡片，点一张跳回白板',
+      libraryEmpty: '还没有卡片',
+      librarySearch: '找卡片或卡片盒',
+      libraryCards: '卡片',
+      libraryBoxes: '卡片盒',
+      tagNone: '没有带这个标签的卡片',
       cardDetails: '卡片详情',
       collapseDetails: '收起详情',
       widenDetails: '展开详情',
@@ -1928,6 +1970,35 @@ window.__ModuleLoader__.load({
       connectCreated: 'Connected. Pick another start card.',
       connectExists: 'Those two cards are already connected',
       connectHint: 'Connect mode: click a start card, then an end card. Or drag the dot on a card’s right edge. Esc exits.',
+      openDetails: 'Open details',
+      expandDetails: 'Expand details',
+      dockDetails: 'Dock on the right',
+      tags: 'Tags',
+      tagHint: 'Tag cards, then switch between them',
+      tagFilterAll: 'All cards',
+      tagAdd: 'Add tag',
+      tagNew: 'New tag',
+      tagNewGroup: 'New group',
+      tagManage: 'Manage tags',
+      tagEmpty: 'No tags yet. Create one, or add it on a card.',
+      tagGroupEmpty: 'No tags in this group',
+      tagUngrouped: 'Ungrouped',
+      tagRename: 'Rename',
+      tagDelete: 'Delete tag',
+      tagDeleteGroup: 'Delete group',
+      tagDeleteConfirm: 'Delete this tag? The cards stay, they just lose it.',
+      tagName: 'Tag name',
+      tagGroupName: 'Group name',
+      tagCards: 'cards',
+      tagNameCol: 'Card',
+      tagBoardCol: 'Board',
+      library: 'Card library',
+      libraryHint: 'See every card, then jump back to its board',
+      libraryEmpty: 'No cards yet',
+      librarySearch: 'Find a card or box',
+      libraryCards: 'Cards',
+      libraryBoxes: 'Boxes',
+      tagNone: 'No cards with this tag',
       cardDetails: 'Card details',
       collapseDetails: 'Collapse details',
       widenDetails: 'Widen details',
@@ -2069,6 +2140,44 @@ window.__ModuleLoader__.load({
       } catch {
         return ''
       }
+    }
+
+    function sanitizeTags(raw) {
+      if (!Array.isArray(raw)) return []
+      const groups = []
+      const groupIds = new Set()
+      const tags = []
+      const tagIds = new Set()
+      const names = new Set()
+      for (const item of raw.slice(0, 200)) {
+        if (!isRecord(item)) continue
+        const id = idAt(item.id)
+        const name = textAt(item.name, 40).trim()
+        if (id === '' || name === '' || groupIds.has(id) || names.has(name)) continue
+        groupIds.add(id)
+        names.add(name)
+        groups.push({ id, name })
+      }
+      for (const item of raw.slice(0, 400)) {
+        if (!isRecord(item) || !Array.isArray(item.tags)) continue
+        for (const tag of item.tags.slice(0, 80)) {
+          if (!isRecord(tag)) continue
+          const id = idAt(tag.id)
+          const name = textAt(tag.name, 40).trim()
+          const key = name.toLocaleLowerCase()
+          if (id === '' || name === '' || tagIds.has(id) || names.has(key)) continue
+          tagIds.add(id)
+          names.add(key)
+          tags.push({ id, name, groupId: groupIds.has(tag.groupId) ? tag.groupId : '' })
+        }
+      }
+      return groups.map((group) => ({ ...group, tags: tags.filter((tag) => tag.groupId === group.id) }))
+        .concat(tags.some((tag) => tag.groupId === '') ? [{ id: '', name: '', tags: tags.filter((tag) => tag.groupId === '') }] : [])
+    }
+
+    function sanitizeCardTags(raw, known) {
+      if (!Array.isArray(raw) || known.size === 0) return []
+      return Array.from(new Set(raw.filter((id) => typeof id === 'string' && known.has(id)))).slice(0, 12)
     }
 
     function sanitizeMeta(item, kind) {
@@ -2612,6 +2721,7 @@ window.__ModuleLoader__.load({
               ? Array.from(new Set(item.mentions.filter((id) => typeof id === 'string').slice(0, 100)))
               : [],
             images: kind === 'shape' ? [] : sanitizeImages(item.images).slice(0, kind === 'board' ? 1 : 6),
+            tags: kind === 'shape' ? [] : (Array.isArray(item.tags) ? item.tags.filter((id) => typeof id === 'string').slice(0, 12) : []),
             ...sanitizeMeta(item, kind),
           })
         }
@@ -2753,6 +2863,11 @@ window.__ModuleLoader__.load({
         })
         root.view = { x: 18, y: 18, zoom: 0.9 }
       }
+      const tagGroups = sanitizeTags(raw.tagGroups)
+      const knownTags = new Set(tagGroups.flatMap((group) => group.tags.map((tag) => tag.id)))
+      for (const item of boards) {
+        for (const card of item.cards) card.tags = sanitizeCardTags(card.tags, knownTags)
+      }
       const validCardIds = new Set(boards.flatMap((item) => item.cards.map((card) => card.id)))
       for (const item of boards) {
         for (const card of item.cards) {
@@ -2800,6 +2915,7 @@ window.__ModuleLoader__.load({
         updatedAt: Math.max(0, numberAt(raw.updatedAt, 0)),
         activeBoardId: stillHas ? activeBoardId : root.id,
         modelLibrary: sanitizeLibrary(raw.modelLibrary),
+        tagGroups,
         boards,
       }
     }
@@ -3137,6 +3253,17 @@ window.__ModuleLoader__.load({
       h('path', { d: 'M12 3.5v11' }),
       h('path', { d: 'M7.5 10.5 12 15l4.5-4.5' }),
       h('path', { d: 'M4.5 19.5h15' }))
+    }
+
+    function IconTag(props) {
+      const size = props.size || 16
+      return h('svg', {
+        width: size, height: size, viewBox: '0 0 24 24', fill: 'none',
+        stroke: 'currentColor', strokeWidth: 1.8, strokeLinecap: 'round', strokeLinejoin: 'round',
+        'aria-hidden': true,
+      },
+      h('path', { d: 'M20 13.2 12.8 20a2 2 0 0 1-2.8 0L3 13V3h10l7 7.2a2 2 0 0 1 0 2.8Z' }),
+      h('circle', { cx: 7.5, cy: 7.5, r: 1.1, fill: 'currentColor', stroke: 'none' }))
     }
 
     function IconSearch(props) {
@@ -3808,6 +3935,14 @@ window.__ModuleLoader__.load({
       const [obsidianFolder, setObsidianFolder] = useState('Inkboard')
       const [obsidianBusy, setObsidianBusy] = useState(false)
       const [sourcesOpen, setSourcesOpen] = useState(false)
+      const [tagsOpen, setTagsOpen] = useState(false)
+      const [libraryOpen, setLibraryOpen] = useState(false)
+      const [libraryQuery, setLibraryQuery] = useState('')
+      const [libraryTab, setLibraryTab] = useState('card')
+      const [tagFilter, setTagFilter] = useState('')
+      const [tagMark, setTagMark] = useState('')
+      const [tagPicker, setTagPicker] = useState(null)
+      const [tagDraft, setTagDraft] = useState('')
       const [sourcesStatus, setSourcesStatus] = useState(null)
       const [sourcesExpanded, setSourcesExpanded] = useState('')
       const [wereadKeyDraft, setWereadKeyDraft] = useState('')
@@ -3848,6 +3983,8 @@ window.__ModuleLoader__.load({
       const [githubSetupOpen, setGithubSetupOpen] = useState(null)
       const [copiedHint, setCopiedHint] = useState('')
       const [editingCardId, setEditingCardId] = useState(null)
+      const [inlineFocus, setInlineFocus] = useState(null)
+      const [detailsOpen, setDetailsOpen] = useState(false)
       const [editingDraft, setEditingDraft] = useState('')
       const [menu, setMenu] = useState(null)
       const [dropBoxId, setDropBoxId] = useState(null)
@@ -3966,9 +4103,22 @@ window.__ModuleLoader__.load({
         const element = inlineEditorRef.current
         if (element === null) return
         element.focus()
-        const end = element.value.length
-        try { element.setSelectionRange(end, end) } catch (_) {}
-      }, [editingCardId])
+        const lines = element.value.split('\n')
+        let start = element.value.length
+        let end = start
+        if (inlineFocus !== null && inlineFocus.field === 'title') {
+          start = 0
+          end = (lines[0] || '').length
+        } else if (inlineFocus !== null && inlineFocus.field === 'body') {
+          const index = Math.max(0, inlineFocus.line || 0) + 1
+          start = 0
+          for (let i = 0; i < index && i < lines.length; i += 1) start += lines[i].length + 1
+          end = Math.min(element.value.length, start + (lines[index] || '').length)
+        }
+        try { element.setSelectionRange(start, end) } catch (_) {}
+      }, [editingCardId, inlineFocus])
+
+
 
       useEffect(() => {
         let alive = true
@@ -4055,6 +4205,110 @@ window.__ModuleLoader__.load({
           return changed ? { ...previous, boards } : previous
         })
       }, [])
+
+      const allTags = useCallback(() => {
+        const groups = doc === null || !Array.isArray(doc.tagGroups) ? [] : doc.tagGroups
+        return groups.flatMap((group) => (group.tags || []).map((tag) => ({ ...tag, groupName: group.name })))
+      }, [doc])
+
+      const createTag = useCallback((name, groupId = '') => {
+        const clean = String(name || '').trim().slice(0, 40)
+        if (clean === '') return null
+        let created = null
+        setDoc((previous) => {
+          if (previous === null) return previous
+          const groups = Array.isArray(previous.tagGroups) ? previous.tagGroups.map((group) => ({ ...group, tags: [...(group.tags || [])] })) : []
+          const existing = groups.flatMap((group) => group.tags).find((tag) => tag.name.toLocaleLowerCase() === clean.toLocaleLowerCase())
+          if (existing !== undefined) {
+            created = existing
+            return previous
+          }
+          created = { id: uid('tag'), name: clean, groupId: '' }
+          const target = groups.find((group) => group.id === groupId && group.id !== '')
+          if (target === undefined) {
+            const loose = groups.find((group) => group.id === '')
+            if (loose === undefined) groups.push({ id: '', name: '', tags: [created] })
+            else loose.tags.push(created)
+          } else {
+            created.groupId = target.id
+            target.tags.push(created)
+          }
+          return { ...previous, tagGroups: groups }
+        })
+        return created
+      }, [])
+
+      const createTagGroup = useCallback((name) => {
+        const clean = String(name || '').trim().slice(0, 40)
+        if (clean === '') return
+        setDoc((previous) => {
+          if (previous === null) return previous
+          const groups = Array.isArray(previous.tagGroups) ? [...previous.tagGroups] : []
+          if (groups.some((group) => group.name === clean)) return previous
+          return { ...previous, tagGroups: [...groups, { id: uid('tg'), name: clean, tags: [] }] }
+        })
+      }, [])
+
+      const renameTag = useCallback((id, name) => {
+        const clean = String(name || '').trim().slice(0, 40)
+        if (clean === '') return
+        setDoc((previous) => {
+          if (previous === null) return previous
+          return {
+            ...previous,
+            tagGroups: (previous.tagGroups || []).map((group) => ({
+              ...group,
+              tags: (group.tags || []).map((tag) => (tag.id === id ? { ...tag, name: clean } : tag)),
+            })),
+          }
+        })
+      }, [])
+
+      const deleteTag = useCallback((id) => {
+        setDoc((previous) => {
+          if (previous === null) return previous
+          return {
+            ...previous,
+            tagGroups: (previous.tagGroups || []).map((group) => ({
+              ...group,
+              tags: (group.tags || []).filter((tag) => tag.id !== id),
+            })),
+            boards: previous.boards.map((item) => ({
+              ...item,
+              cards: item.cards.map((card) => (!Array.isArray(card.tags) || !card.tags.includes(id)
+                ? card
+                : { ...card, tags: card.tags.filter((tagId) => tagId !== id) })),
+            })),
+          }
+        })
+        setTagFilter((current) => (current === id ? '' : current))
+      }, [])
+
+      const deleteTagGroup = useCallback((id) => {
+        setDoc((previous) => {
+          if (previous === null || id === '') return previous
+          const groups = previous.tagGroups || []
+          const source = groups.find((group) => group.id === id)
+          if (source === undefined) return previous
+          const rest = groups.filter((group) => group.id !== id)
+          const loose = rest.find((group) => group.id === '')
+          const moved = (source.tags || []).map((tag) => ({ ...tag, groupId: '' }))
+          if (loose === undefined) rest.push({ id: '', name: '', tags: moved })
+          else loose.tags.push(...moved)
+          return { ...previous, tagGroups: rest }
+        })
+      }, [])
+
+      const toggleCardTag = useCallback((cardId, tagId) => {
+        updateBoard((current) => ({
+          ...current,
+          cards: current.cards.map((card) => {
+            if (card.id !== cardId || card.kind === 'shape') return card
+            const tags = Array.isArray(card.tags) ? card.tags : []
+            return { ...card, tags: tags.includes(tagId) ? tags.filter((id) => id !== tagId) : [...tags, tagId].slice(0, 12) }
+          }),
+        }))
+      }, [updateBoard])
 
       const updateCard = useCallback((id, patch) => {
         updateBoard((current) => ({
@@ -4624,6 +4878,7 @@ window.__ModuleLoader__.load({
         })
         if (owner === board) {
           setEditingCardId(card.id)
+          setInlineFocus(null)
           setEditingDraft(title)
         }
         setSelectedCardId(null)
@@ -6327,6 +6582,14 @@ window.__ModuleLoader__.load({
           const tag = target && target.tagName ? target.tagName : ''
           const editing = tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || (target && target.isContentEditable === true)
           if (event.key === 'Escape') {
+            if (tagPicker !== null) {
+              setTagPicker(null)
+              return
+            }
+            if (tagsOpen) {
+              setTagsOpen(false)
+              return
+            }
             if (exportOpen) {
               setExportOpen(false)
               return
@@ -6404,7 +6667,7 @@ window.__ModuleLoader__.load({
           window.removeEventListener('keyup', onKeyUp)
           window.removeEventListener('blur', onBlur)
         }
-      }, [assistantOpen, cancelLinkDrag, changelogOpen, closeAssistant, exitPresent, exportOpen, importOpen, menu, presentOn, removeSelected, selectedCardId, selectedEdgeId, selectedFigureId, selectedGroupId, selectedIds, selectedStrokeId, removeEdge, updateBoard])
+      }, [assistantOpen, cancelLinkDrag, changelogOpen, closeAssistant, exitPresent, exportOpen, importOpen, menu, presentOn, removeSelected, selectedCardId, selectedEdgeId, selectedFigureId, selectedGroupId, selectedIds, selectedStrokeId, removeEdge, tagPicker, tagsOpen, updateBoard])
 
       useEffect(() => {
         const element = canvasRef.current
@@ -6485,6 +6748,7 @@ window.__ModuleLoader__.load({
         }
         updateBoard((current) => ({ ...current, cards: [...current.cards, card] }))
         setEditingCardId(card.id)
+        setInlineFocus(null)
         setEditingDraft('')
         setSelectedCardId(card.id)
         setSelectedFigureId(null)
@@ -6579,13 +6843,15 @@ window.__ModuleLoader__.load({
         })
       }, [doc, editingCardId, editingDraft, mention, t])
 
-      const startInlineEdit = useCallback((card) => {
+      const startInlineEdit = useCallback((card, focus) => {
         if (card === null || card === undefined) return
         titleEditRef.current = null
         setTitleEditId(null)
         setEditingCardId(card.id)
+        setInlineFocus(focus || null)
         setEditingDraft(card.body === '' ? card.title : `${card.title}\n${card.body}`)
         setSelectedCardId(null)
+        setDetailsOpen(false)
         setSelectedEdgeId(null)
         setMenu(null)
         setMode('select')
@@ -6598,6 +6864,7 @@ window.__ModuleLoader__.load({
         if (id === null) return
         const card = board === null ? undefined : board.cards.find((item) => item.id === id)
         setEditingCardId(null)
+        setInlineFocus(null)
         setMention(null)
         setMentionActive(0)
         if (card !== undefined && card.kind === 'note' && editingDraft.trim() !== '') {
@@ -6912,6 +7179,7 @@ window.__ModuleLoader__.load({
         }
         updateBoard((current) => ({ ...current, cards: [...current.cards, card] }))
         setEditingCardId(card.id)
+        setInlineFocus(null)
         setEditingDraft('')
         setSelectedCardId(null)
         setSelectedEdgeId(null)
@@ -6927,7 +7195,7 @@ window.__ModuleLoader__.load({
         try { element.focus({ preventScroll: true }) } catch (_) { element.focus() }
       }, [])
 
-      const selectCard = useCallback((id) => {
+      const selectCard = useCallback((id, options) => {
         const active = document.activeElement
         if (active && active !== document.body && typeof active.blur === 'function'
           && (active.tagName === 'INPUT' || active.tagName === 'TEXTAREA' || active.isContentEditable === true)) {
@@ -6935,6 +7203,8 @@ window.__ModuleLoader__.load({
         }
         setSelectedCardId(id)
         setSelectedEdgeId(null)
+        if (!options || options.details !== true) setDetailsOpen(false)
+        else setDetailsOpen(true)
         focusCanvas()
         const root = rootRef.current
         if (root !== null && typeof root.focus === 'function') {
@@ -7146,6 +7416,7 @@ window.__ModuleLoader__.load({
 
       const startCardDrag = useCallback((event, card) => {
         if (event.button !== 0) return
+        if (event.target.closest('.dsh-inkboard-line-grip, .dsh-inkboard-card-details, .dsh-inkboard-tag') !== null) return
         event.stopPropagation()
         if (editingCardId === card.id) return
         if (mode === 'connect') {
@@ -7290,8 +7561,9 @@ window.__ModuleLoader__.load({
             }
           })
         }
+        setTagMark('')
         if (drag === null || drag.moved) return
-        /* 单击只选中（右侧改色、改名），双击或右侧「打开盒子」才进去。 */
+        /* 单击只选中，不弹详情。详情由卡片上的按钮打开。 */
         setSelectedGroupId(null)
         selectCard(drag.id)
       }, [board, boxUnderPointer, doc, hangOnQuestion, moveCardsInto, placeCardInSlot, selectCard, updateBoard])
@@ -7483,6 +7755,7 @@ window.__ModuleLoader__.load({
       }, [updateCard])
 
       const startPan = useCallback((event) => {
+        if (event.button === 0) setTagMark('')
         if (event.button !== 0 && event.button !== 1) return
         const handPan = event.button === 1 || spaceHeldRef.current
         if (event.button === 1) event.preventDefault()
@@ -7650,6 +7923,7 @@ window.__ModuleLoader__.load({
           const ids = cardsInRect(picked)
           setSelectedIds(ids)
           setSelectedCardId(ids.length === 1 ? ids[0] : null)
+          setDetailsOpen(false)
           setSelectedGroupId(null)
           setSelectedEdgeId(null)
           setSelectedStrokeId(null)
@@ -7658,6 +7932,7 @@ window.__ModuleLoader__.load({
         }
         if (pan !== null && !pan.moved) {
           setSelectedCardId(null)
+          setDetailsOpen(false)
           setSelectedIds([])
           setSelectedGroupId(null)
           setSelectedEdgeId(null)
@@ -8171,7 +8446,8 @@ window.__ModuleLoader__.load({
             + (draggingId === card.id ? ' is-dragging' : '')
             + (dropBoxId === card.id ? ' is-drop-target' : '')
             + (resizingId === card.id ? ' is-resizing' : '')
-            + (mode === 'connect' ? ' is-connecting' : ''),
+            + (mode === 'connect' ? ' is-connecting' : '')
+            + (tagMark !== '' && !(card.tags || []).includes(tagMark) ? ' is-tag-dim' : ''),
           'data-inkboard-card': card.id,
           draggable: false,
           onDragStart: isShape ? undefined : (event) => {
@@ -8426,19 +8702,46 @@ window.__ModuleLoader__.load({
                 h('div', {
                   key: 'title',
                   className: 'dsh-inkboard-card-title' + (card.title === '' ? ' is-placeholder' : ''),
-                  onPointerDown: (event) => startWordDrag(event, card, 'title'),
+                  onPointerDown: (event) => {
+                    if (isBox || isShape) return
+                    event.stopPropagation()
+                    startWordDrag(event, card, 'title')
+                  },
+                  onClick: isBox || isShape ? undefined : (event) => {
+                    event.stopPropagation()
+                    startInlineEdit(card, { field: 'title' })
+                  },
+                  onDoubleClick: isBox || isShape ? undefined : (event) => event.stopPropagation(),
                 }, card.title === '' ? t('untitled') : renderMentionedText(card, card.title)),
-                card.body === ''
-                  ? null
+                !isBox && !isShape && card.body === ''
+                  ? (!active ? null : h('div', {
+                    key: 'body-empty',
+                    className: 'dsh-inkboard-card-body is-empty',
+                    onPointerDown: (event) => event.stopPropagation(),
+                    onClick: (event) => {
+                      event.stopPropagation()
+                      startInlineEdit(card, { field: 'body', line: 0 })
+                    },
+                    onDoubleClick: (event) => event.stopPropagation(),
+                  }, t('cardBody')))
                   : h('div', {
                     key: 'body',
-                    className: 'dsh-inkboard-card-body' + (active && !editing && !isBox && !isShape ? ' is-lines' : ''),
-                    style: active && !editing && !isBox && !isShape ? undefined : { WebkitLineClamp: String(cardBodyLines(card)) },
+                    className: 'dsh-inkboard-card-body' + (!editing && !isBox && !isShape && card.body !== '' ? ' is-lines' : ''),
+                    style: !editing && !isBox && !isShape ? undefined : { WebkitLineClamp: String(cardBodyLines(card)) },
                     onPointerDown: (event) => {
+                      if (isBox || isShape) return
+                      event.stopPropagation()
                       if (event.target.closest('.dsh-inkboard-line-grip') !== null) return
                       startWordDrag(event, card, 'body')
                     },
-                  }, active && !editing && !isBox && !isShape
+                    onClick: isBox || isShape ? undefined : (event) => {
+                      event.stopPropagation()
+                      const line = event.target.closest('.dsh-inkboard-line')
+                      const index = line === null ? 0 : Math.max(0, Array.from(line.parentElement.children).indexOf(line))
+                      startInlineEdit(card, { field: 'body', line: index })
+                    },
+                    onDoubleClick: isBox || isShape ? undefined : (event) => event.stopPropagation(),
+                  }, !editing && !isBox && !isShape
                     ? renderLines(card, card.body, 'card')
                     : renderMentionedText(card, card.body)),
                 images.length === 0 && pending.length === 0
@@ -8476,6 +8779,41 @@ window.__ModuleLoader__.load({
                       ? h('span', { className: 'dsh-inkboard-card-mentions' }, '@' + card.mentions.length)
                       : null)
                   : null,
+                isShape
+                  ? null
+                  : h('div', {
+                    key: 'tags',
+                    className: 'dsh-inkboard-card-tags',
+                    onPointerDown: (event) => event.stopPropagation(),
+                    onClick: (event) => event.stopPropagation(),
+                    onDoubleClick: (event) => event.stopPropagation(),
+                  },
+                  (card.tags || []).map((id) => {
+                    const tag = allTags().find((item) => item.id === id)
+                    if (tag === undefined) return null
+                    return h('button', {
+                      key: id,
+                      type: 'button',
+                      className: 'dsh-inkboard-tag' + (tagFilter === id ? ' is-on' : ''),
+                      onClick: (event) => {
+                        event.stopPropagation()
+                        setTagFilter((current) => (current === id ? '' : id))
+                      },
+                    }, '# ' + tag.name)
+                  }),
+                  active
+                    ? h('button', {
+                      type: 'button',
+                      className: 'dsh-inkboard-tag is-add',
+                      title: t('tagAdd'),
+                      onClick: (event) => {
+                        event.stopPropagation()
+                        const rect = event.currentTarget.getBoundingClientRect()
+                        setTagDraft('')
+                        setTagPicker({ cardId: card.id, x: rect.left, y: rect.bottom + 6 })
+                      },
+                    }, '+ ' + t('tagAdd'))
+                    : null),
               ]),
         editing && mention !== null
           ? h('div', {
@@ -8503,6 +8841,25 @@ window.__ModuleLoader__.load({
                 h('span', { className: 'dsh-inkboard-mention-kind' + (c.card.kind === 'board' ? ' is-box' : '') },
                   c.card.kind === 'board' ? t('boxType') : t('cardType')))))
           : null,
+        editing || isShape
+          ? null
+          : h('button', {
+            type: 'button',
+            className: 'dsh-inkboard-card-details' + (selectedCardId === card.id && detailsOpen ? ' is-on' : ''),
+            title: t('openDetails'),
+            'aria-label': t('openDetails'),
+            'aria-pressed': selectedCardId === card.id && detailsOpen,
+            onPointerDown: (event) => event.stopPropagation(),
+            onDoubleClick: (event) => event.stopPropagation(),
+            onClick: (event) => {
+              event.stopPropagation()
+              if (selectedCardId === card.id && detailsOpen) {
+                setDetailsOpen(false)
+                return
+              }
+              selectCard(card.id, { details: true })
+            },
+          }, h(IconPanel, { size: 13 })),
         editing
           ? null
           : ['top', 'right', 'bottom', 'left'].map((side) => h('button', {
@@ -8534,7 +8891,7 @@ window.__ModuleLoader__.load({
           })))
       }
 
-      const inspector = selectedCard !== null
+      const inspector = selectedCard !== null && detailsOpen
         ? (() => {
           const isBox = selectedCard.kind === 'board' && selectedCard.boardId !== ''
           const isShape = selectedCard.kind === 'shape'
@@ -8573,8 +8930,8 @@ window.__ModuleLoader__.load({
                 h('button', {
                   type: 'button',
                   className: 'dsh-inkboard-icon-btn' + (inspectorWide ? ' is-active' : ''),
-                  title: inspectorWide ? t('narrowDetails') : t('widenDetails'),
-                  'aria-label': inspectorWide ? t('narrowDetails') : t('widenDetails'),
+                  title: inspectorWide ? t('dockDetails') : t('expandDetails'),
+                  'aria-label': inspectorWide ? t('dockDetails') : t('expandDetails'),
                   'aria-pressed': inspectorWide,
                   onClick: () => setInspectorWide((value) => !value),
                 }, h(IconPanel, { size: 15 })),
@@ -8587,7 +8944,7 @@ window.__ModuleLoader__.load({
                 h('button', {
                   type: 'button', className: 'dsh-inkboard-icon-btn',
                   title: t('collapseDetails'), 'aria-label': t('collapseDetails'),
-                  onClick: () => setSelectedCardId(null),
+                  onClick: () => { setDetailsOpen(false); setInspectorWide(false) },
                 }, h(IconChevronsRight, { size: 15 })))),
             h('input', {
               ref: titleRef,
@@ -8627,6 +8984,31 @@ window.__ModuleLoader__.load({
                   onChange: (event) => updateCard(selectedCard.id, { body: event.target.value }),
                   onPaste: (event) => pasteImages(event, selectedCard.id),
                 })),
+            isShape
+              ? null
+              : h('div', { className: 'dsh-inkboard-field' },
+                h('span', { className: 'dsh-inkboard-field-label' }, t('tags')),
+                h('div', { className: 'dsh-inkboard-card-tags' },
+                  (selectedCard.tags || []).map((id) => {
+                    const tag = allTags().find((item) => item.id === id)
+                    if (tag === undefined) return null
+                    return h('button', {
+                      key: id,
+                      type: 'button',
+                      className: 'dsh-inkboard-tag is-on',
+                      title: t('tagDelete'),
+                      onClick: () => toggleCardTag(selectedCard.id, id),
+                    }, '# ' + tag.name + ' ×')
+                  }),
+                  h('button', {
+                    type: 'button',
+                    className: 'dsh-inkboard-tag is-add',
+                    onClick: (event) => {
+                      const rect = event.currentTarget.getBoundingClientRect()
+                      setTagDraft('')
+                      setTagPicker({ cardId: selectedCard.id, x: rect.left, y: rect.bottom + 6 })
+                    },
+                  }, '+ ' + t('tagAdd')))),
             isBox || isShape
               ? null
               : h('label', { className: 'dsh-inkboard-field' },
@@ -9443,6 +9825,24 @@ window.__ModuleLoader__.load({
           'aria-label': t('handoffCodex'),
           onClick: () => { void copyAgentPrompt() },
         }, h('span', { className: 'dsh-inkboard-btn-label' }, copiedHint === 'handoff' ? t('sourcesCopied') : t('handoffCodex'))),
+        h('button', {
+          key: 'library',
+          type: 'button',
+          className: 'dsh-inkboard-btn' + (libraryOpen ? ' is-active' : ''),
+          title: t('libraryHint'),
+          'aria-label': t('library'),
+          'aria-pressed': libraryOpen,
+          onClick: () => { setMoreOpen(false); setLibraryQuery(''); setLibraryTab('card'); setLibraryOpen(true) },
+        }, h(IconNote, { size: 14 }), h('span', { className: 'dsh-inkboard-btn-label' }, t('library'))),
+        h('button', {
+          key: 'tags',
+          type: 'button',
+          className: 'dsh-inkboard-btn' + (tagsOpen || tagFilter !== '' ? ' is-active' : ''),
+          title: t('tagHint'),
+          'aria-label': t('tags'),
+          'aria-pressed': tagsOpen,
+          onClick: () => { setMoreOpen(false); setTagsOpen(true) },
+        }, h(IconTag, { size: 14 }), h('span', { className: 'dsh-inkboard-btn-label' }, t('tags'))),
         h('button', {
           key: 'search',
           type: 'button',
@@ -11021,6 +11421,248 @@ window.__ModuleLoader__.load({
                   copiedHint === 'mcp' ? t('sourcesCopied') : t('sourcesMcpHint')))
               : sourceLauncher
 
+      const tagById = new Map(allTags().map((tag) => [tag.id, tag]))
+      const tagMatches = tagFilter === '' || doc === null
+        ? []
+        : doc.boards.flatMap((item) => item.cards
+          .filter((card) => card.kind !== 'shape' && (card.tags || []).includes(tagFilter))
+          .map((card) => ({ card, board: item })))
+      const openTaggedCard = (entry) => {
+        if (doc !== null && entry.board.id !== doc.activeBoardId) openBoard(entry.board.id)
+        setSelectedCardId(entry.card.id)
+        setDetailsOpen(false)
+        setTagsOpen(false)
+        setLibraryOpen(false)
+        setTagMark(tagFilter)
+        window.setTimeout(() => setTagMark((current) => (current === tagFilter ? '' : current)), 3000)
+      }
+      const submitTag = (cardId, groupId = '') => {
+        const created = createTag(tagDraft, groupId)
+        if (created !== null) toggleCardTag(cardId, created.id)
+        setTagDraft('')
+      }
+      const tagPickerView = tagPicker === null
+        ? null
+        : h('div', {
+          className: 'dsh-inkboard-tag-picker-backdrop',
+          onPointerDown: () => setTagPicker(null),
+        },
+        h('div', {
+          className: 'dsh-inkboard-tag-picker',
+          style: { left: Math.max(8, Math.min(tagPicker.x, window.innerWidth - 248)), top: Math.min(tagPicker.y, window.innerHeight - 280) },
+          onPointerDown: (event) => event.stopPropagation(),
+        },
+        h('input', {
+          className: 'dsh-inkboard-input',
+          value: tagDraft,
+          placeholder: t('tagName'),
+          autoFocus: true,
+          onChange: (event) => setTagDraft(event.target.value),
+          onKeyDown: (event) => {
+            if (event.key === 'Enter') submitTag(tagPicker.cardId)
+            if (event.key === 'Escape') setTagPicker(null)
+          },
+        }),
+        h('div', { className: 'dsh-inkboard-tag-picker-list' },
+          allTags().length === 0
+            ? h('div', { className: 'dsh-inkboard-tag-empty' }, t('tagEmpty'))
+            : allTags()
+              .filter((tag) => tagDraft.trim() === '' || tag.name.toLocaleLowerCase().includes(tagDraft.trim().toLocaleLowerCase()))
+              .map((tag) => {
+                const card = board === null ? undefined : board.cards.find((item) => item.id === tagPicker.cardId)
+                const on = card !== undefined && (card.tags || []).includes(tag.id)
+                return h('button', {
+                  key: tag.id,
+                  type: 'button',
+                  className: 'dsh-inkboard-tag-option' + (on ? ' is-on' : ''),
+                  onClick: () => { toggleCardTag(tagPicker.cardId, tag.id); setTagPicker(null) },
+                }, h('span', null, '# ' + tag.name), h('span', { className: 'dsh-inkboard-tag-check' }, on ? '✓' : ''))
+              })),
+        h('div', { className: 'dsh-inkboard-tag-picker-actions' },
+          h('button', {
+            type: 'button',
+            className: 'dsh-inkboard-btn',
+            disabled: tagDraft.trim() === '',
+            onClick: () => submitTag(tagPicker.cardId),
+          }, t('tagNew')),
+          h('button', {
+            type: 'button',
+            className: 'dsh-inkboard-btn',
+            onClick: () => { setTagPicker(null); setTagsOpen(true) },
+          }, t('tagManage')))))
+      const libraryCards = doc === null
+        ? []
+        : doc.boards.flatMap((item) => item.cards
+          .filter((card) => card.kind !== 'shape')
+          .map((card) => ({ card, board: item })))
+          .filter((entry) => {
+            const query = libraryQuery.trim().toLocaleLowerCase()
+            if (query === '') return true
+            const box = entry.card.kind === 'board' ? doc.boards.find((item) => item.id === entry.card.boardId) : null
+            const title = box === null || box === undefined ? entry.card.title : (box.title || entry.card.title)
+            const text = `${title}\n${entry.card.body}\n${entry.board.title}`.toLocaleLowerCase()
+            return text.includes(query)
+          })
+      const libraryNotes = libraryCards.filter((entry) => entry.card.kind !== 'board')
+      const libraryBoxes = libraryCards.filter((entry) => entry.card.kind === 'board')
+      const libraryShown = libraryTab === 'box' ? libraryBoxes : libraryNotes
+      const libraryDialog = !libraryOpen
+        ? null
+        : h('div', {
+          className: 'dsh-inkboard-import-overlay',
+          onPointerDown: (event) => { if (event.target === event.currentTarget) setLibraryOpen(false) },
+        },
+        h('div', { className: 'dsh-inkboard-library', onPointerDown: (event) => event.stopPropagation() },
+          h('div', { className: 'dsh-inkboard-tags-head' },
+            h('strong', null, t('library')),
+            h('div', { className: 'dsh-inkboard-library-tabs' },
+              h('button', {
+                type: 'button',
+                className: 'dsh-inkboard-btn' + (libraryTab === 'card' ? ' is-active' : ''),
+                onClick: () => setLibraryTab('card'),
+              }, t('libraryCards') + ' ' + libraryNotes.length),
+              h('button', {
+                type: 'button',
+                className: 'dsh-inkboard-btn' + (libraryTab === 'box' ? ' is-active' : ''),
+                onClick: () => setLibraryTab('box'),
+              }, t('libraryBoxes') + ' ' + libraryBoxes.length)),
+            h('input', {
+              className: 'dsh-inkboard-input is-library-search',
+              value: libraryQuery,
+              placeholder: t('librarySearch'),
+              onChange: (event) => setLibraryQuery(event.target.value),
+            }),
+            h('button', { type: 'button', className: 'dsh-inkboard-btn', onClick: () => setLibraryOpen(false) }, t('close'))),
+          libraryShown.length === 0
+            ? h('div', { className: 'dsh-inkboard-tag-empty' }, t('libraryEmpty'))
+            : h('div', { className: 'dsh-inkboard-library-grid' },
+              libraryShown.map((entry) => {
+                const box = entry.card.kind === 'board' ? doc.boards.find((item) => item.id === entry.card.boardId) : null
+                const title = box === null || box === undefined ? (entry.card.title || t('untitled')) : (box.title || entry.card.title || t('untitled'))
+                const inside = box === null || box === undefined ? 0 : box.cards.filter((card) => card.kind !== 'shape').length
+                const tags = (entry.card.tags || []).map((id) => tagById.get(id)).filter(Boolean)
+                return h('article', {
+                  key: entry.card.id,
+                  className: 'dsh-inkboard-library-card' + (entry.card.kind === 'board' ? ' is-box' : ''),
+                  'data-color': entry.card.color,
+                },
+                h('button', {
+                  type: 'button',
+                  className: 'dsh-inkboard-library-open',
+                  title: t('openDetails'),
+                  'aria-label': t('openDetails'),
+                  onClick: () => openTaggedCard(entry),
+                }, h(IconPanel, { size: 13 })),
+                h('button', {
+                  type: 'button',
+                  className: 'dsh-inkboard-library-body',
+                  onClick: () => openTaggedCard(entry),
+                },
+                h('strong', null, title),
+                h('div', { className: 'dsh-inkboard-library-copy' }, entry.card.kind === 'board'
+                  ? (inside + ' ' + t('libraryCards'))
+                  : renderMentionedText(entry.card, entry.card.body || '')),
+                tags.length === 0
+                  ? null
+                  : h('div', { className: 'dsh-inkboard-card-tags' }, tags.slice(0, 3).map((tag) => h('span', { key: tag.id, className: 'dsh-inkboard-tag' }, '# ' + tag.name))),
+                h('span', null, entry.board.title)))
+              }))))
+      const tagsDialog = !tagsOpen
+        ? null
+        : h('div', {
+          className: 'dsh-inkboard-import-overlay',
+          onPointerDown: (event) => { if (event.target === event.currentTarget) setTagsOpen(false) },
+        },
+        h('div', { className: 'dsh-inkboard-tags-panel', onPointerDown: (event) => event.stopPropagation() },
+          h('div', { className: 'dsh-inkboard-tags-head' },
+            h('strong', null, t('tags')),
+            h('button', { type: 'button', className: 'dsh-inkboard-btn', onClick: () => setTagsOpen(false) }, t('close'))),
+          h('div', { className: 'dsh-inkboard-tags-layout' },
+            h('div', { className: 'dsh-inkboard-tags-side' },
+              h('button', {
+                type: 'button',
+                className: 'dsh-inkboard-tag-row' + (tagFilter === '' ? ' is-on' : ''),
+                onClick: () => setTagFilter(''),
+              }, t('tagFilterAll')),
+              (doc === null ? [] : doc.tagGroups || []).map((group) => h('div', { key: group.id || 'loose', className: 'dsh-inkboard-tag-group' },
+                group.id === ''
+                  ? null
+                  : h('div', { className: 'dsh-inkboard-tag-group-name' },
+                    group.name,
+                    h('button', {
+                      type: 'button',
+                      className: 'dsh-inkboard-tag-mini',
+                      title: t('tagDeleteGroup'),
+                      onClick: () => deleteTagGroup(group.id),
+                    }, '×')),
+                (group.tags || []).length === 0
+                  ? h('div', { className: 'dsh-inkboard-tag-empty' }, t('tagGroupEmpty'))
+                  : group.tags.map((tag) => h('button', {
+                    key: tag.id,
+                    type: 'button',
+                    className: 'dsh-inkboard-tag-row' + (tagFilter === tag.id ? ' is-on' : ''),
+                    onClick: () => setTagFilter(tag.id),
+                  }, h('span', null, '# ' + tag.name), h('span', null, String((doc.boards || []).reduce((sum, item) => sum + item.cards.filter((card) => (card.tags || []).includes(tag.id)).length, 0))))),
+              )),
+              h('form', {
+                className: 'dsh-inkboard-tag-create',
+                onSubmit: (event) => {
+                  event.preventDefault()
+                  const data = new FormData(event.currentTarget)
+                  createTag(data.get('name'))
+                  event.currentTarget.reset()
+                },
+              },
+              h('input', { name: 'name', className: 'dsh-inkboard-input', placeholder: t('tagNew'), maxLength: 40 }),
+              h('button', { type: 'submit', className: 'dsh-inkboard-btn' }, '+')),
+              h('form', {
+                className: 'dsh-inkboard-tag-create',
+                onSubmit: (event) => {
+                  event.preventDefault()
+                  const data = new FormData(event.currentTarget)
+                  createTagGroup(data.get('name'))
+                  event.currentTarget.reset()
+                },
+              },
+              h('input', { name: 'name', className: 'dsh-inkboard-input', placeholder: t('tagNewGroup'), maxLength: 40 }),
+              h('button', { type: 'submit', className: 'dsh-inkboard-btn' }, '+'))),
+            h('div', { className: 'dsh-inkboard-tags-main' },
+              h('div', { className: 'dsh-inkboard-tags-main-head' },
+                h('strong', null, tagFilter === '' ? t('tagFilterAll') : '# ' + ((tagById.get(tagFilter) || {}).name || '')),
+                h('span', null, String(tagFilter === '' ? (doc === null ? 0 : doc.boards.reduce((sum, item) => sum + item.cards.filter((card) => card.kind !== 'shape').length, 0)) : tagMatches.length) + ' ' + t('tagCards'))),
+              tagFilter !== '' && tagMatches.length === 0
+                ? h('div', { className: 'dsh-inkboard-tag-empty' }, t('tagNone'))
+                : h('div', { className: 'dsh-inkboard-tag-table' },
+                  h('div', { className: 'dsh-inkboard-tag-table-head' },
+                    h('span', null, t('tagNameCol')),
+                    h('span', null, t('tagBoardCol'))),
+                  (tagFilter === '' && doc !== null
+                    ? doc.boards.flatMap((item) => item.cards.filter((card) => card.kind !== 'shape').map((card) => ({ card, board: item })))
+                    : tagMatches).map((entry) => h('button', {
+                    key: entry.card.id,
+                    type: 'button',
+                    className: 'dsh-inkboard-tag-card',
+                    onClick: () => openTaggedCard(entry),
+                  },
+                  h('strong', null, entry.card.title || entry.card.body.split('\n')[0] || t('untitled')),
+                  h('span', null, entry.board.title)))),
+              tagFilter === ''
+                ? null
+                : h('div', { className: 'dsh-inkboard-tag-main-actions' },
+                  h('button', {
+                    type: 'button',
+                    className: 'dsh-inkboard-btn',
+                    onClick: () => {
+                      const tag = tagById.get(tagFilter)
+                      const next = window.prompt(t('tagRename'), tag === undefined ? '' : tag.name)
+                      if (next !== null) renameTag(tagFilter, next)
+                    },
+                  }, t('tagRename')),
+                  h('button', {
+                    type: 'button',
+                    className: 'dsh-inkboard-btn is-danger',
+                    onClick: () => { if (window.confirm(t('tagDeleteConfirm'))) deleteTag(tagFilter) },
+                  }, t('tagDelete')))))))
       const sourcesDialog = !sourcesOpen
         ? null
         : h('div', {
@@ -11327,7 +11969,7 @@ window.__ModuleLoader__.load({
           event.preventDefault()
           void takeClipboardImage(selectedCard === null ? '' : selectedCard.id, clipboard, false)
         },
-      }, topbar, toolbar, body, reuseDialog, decomposeDialog, importDialog, sourcesDialog, exportMenuView, searchDialog, noticeView)
+      }, topbar, toolbar, body, reuseDialog, decomposeDialog, importDialog, sourcesDialog, tagsDialog, libraryDialog, tagPickerView, exportMenuView, searchDialog, noticeView)
     }
 
     const CSS = `
@@ -12020,22 +12662,23 @@ body[data-ds-dark-theme] .dsh-inkboard-root {
 }
 .dsh-inkboard-line {
   position: relative;
-  display: block;
+  display: flex;
+  align-items: flex-start;
+  gap: 4px;
   min-height: 1.55em;
-  padding-left: 16px;
 }
 .dsh-inkboard-line-grip {
-  position: absolute;
-  left: 0;
-  top: 2px;
-  width: 14px;
+  flex: none;
+  width: 12px;
   height: 16px;
+  margin-top: 1px;
   padding: 0;
   border: none;
   background: transparent;
   opacity: 0;
   cursor: grab;
 }
+.dsh-inkboard-card:hover .dsh-inkboard-line-grip,
 .dsh-inkboard-line:hover .dsh-inkboard-line-grip,
 .dsh-inkboard-line-grip:focus-visible { opacity: 1; }
 .dsh-inkboard-line-grip.is-empty { pointer-events: none; }
@@ -12055,13 +12698,17 @@ body[data-ds-dark-theme] .dsh-inkboard-root {
   background: #98a2b3;
   box-shadow: 0 5px 0 #98a2b3, 0 10px 0 #98a2b3;
 }
-.dsh-inkboard-line-text { min-width: 0; }
+.dsh-inkboard-line-text { min-width: 0; flex: 1; }
+.dsh-inkboard-line.is-cited .dsh-inkboard-line-text { color: #2b6cb0; }
 .dsh-inkboard-card-body.is-lines {
   display: block;
-  overflow: auto;
+  overflow: visible;
   -webkit-line-clamp: unset;
+  -webkit-box-orient: unset;
+  white-space: normal;
   user-select: text;
 }
+.dsh-inkboard-card.is-active .dsh-inkboard-card-content { overflow: visible; }
 .dsh-inkboard-card-body {
   flex: 1 1 auto;
   min-height: 0;
@@ -12548,6 +13195,118 @@ body[data-ds-dark-theme] .dsh-inkboard-stroke { stroke: #f4f1ea; }
 .dsh-inkboard-question.is-active, .dsh-inkboard-question:hover { background: var(--dsw-alias-bg-layer-2); }
 .dsh-inkboard-question-child { padding-left: 16px; color: var(--dsw-alias-label-secondary); }
 .dsh-inkboard-card-type { flex: none; font-size: 10px; letter-spacing: .04em; color: var(--ib-card-muted); }
+.dsh-inkboard-card-details {
+  position: absolute; top: 6px; right: 28px; z-index: 4;
+  width: 22px; height: 22px; border: none; border-radius: 6px; padding: 0;
+  display: inline-flex; align-items: center; justify-content: center;
+  background: color-mix(in srgb, var(--ib-card-bg) 88%, transparent);
+  color: var(--ib-card-muted, var(--dsw-alias-label-secondary)); cursor: pointer;
+}
+.dsh-inkboard-card-details:hover,
+.dsh-inkboard-card-details.is-on { color: var(--dsw-alias-label-primary); background: var(--dsw-alias-bg-layer-2); }
+.dsh-inkboard-card.is-tag-dim { opacity: .28; }
+.dsh-inkboard-card-tags {
+  display: flex; flex-wrap: wrap; gap: 4px; margin-top: 2px;
+}
+.dsh-inkboard-tag, .dsh-inkboard-tag-option, .dsh-inkboard-tag-row, .dsh-inkboard-tag-card {
+  border: none; background: color-mix(in srgb, var(--dsw-alias-label-primary) 7%, transparent);
+  color: inherit; border-radius: 999px; font: inherit; font-size: 11px; cursor: pointer;
+}
+.dsh-inkboard-tag { padding: 1px 7px; }
+.dsh-inkboard-tag.is-add { background: transparent; color: var(--dsw-alias-label-secondary); }
+.dsh-inkboard-tag.is-on, .dsh-inkboard-tag-row.is-on, .dsh-inkboard-tag-option.is-on {
+  background: color-mix(in srgb, #5aa7e6 18%, transparent); color: #24679d;
+}
+.dsh-inkboard-tag-picker-backdrop { position: fixed; inset: 0; z-index: 39; }
+.dsh-inkboard-tag-picker {
+  position: fixed; z-index: 40; width: 232px; padding: 8px;
+  border: 1px solid var(--dsw-alias-border-l1); border-radius: 12px;
+  background: var(--dsw-alias-bg-layer-1); box-shadow: 0 12px 32px rgba(16, 24, 40, .16);
+}
+.dsh-inkboard-tag-picker-list { max-height: 180px; overflow: auto; margin: 6px 0; }
+.dsh-inkboard-tag-option, .dsh-inkboard-tag-row {
+  display: flex; width: 100%; align-items: center; justify-content: space-between;
+  border-radius: 8px; padding: 6px 8px; text-align: left;
+}
+.dsh-inkboard-tag-picker-actions, .dsh-inkboard-tag-create, .dsh-inkboard-tag-main-actions {
+  display: flex; gap: 6px;
+}
+.dsh-inkboard-library {
+  width: min(1180px, calc(100vw - 40px)); height: min(820px, calc(100vh - 40px));
+  display: flex; flex-direction: column; border-radius: 16px; overflow: hidden;
+  background: #eceae6; border: 1px solid var(--dsw-alias-border-l1);
+}
+.dsh-inkboard-library .dsh-inkboard-tags-head { gap: 12px; background: #f7f6f3; }
+.dsh-inkboard-library-tabs { display: flex; gap: 6px; }
+.dsh-inkboard-input.is-library-search { flex: 1; max-width: 360px; }
+.dsh-inkboard-library-grid {
+  flex: 1; min-height: 0; overflow: auto; padding: 16px 18px 22px;
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px;
+  align-content: start;
+}
+.dsh-inkboard-library-card {
+  position: relative; display: flex; min-height: 188px;
+  border: 1px solid rgba(16, 24, 40, .06); border-radius: 14px;
+  background: #fff; box-shadow: 0 1px 2px rgba(16, 24, 40, .04);
+  transition: transform .16s ease, box-shadow .16s ease;
+}
+.dsh-inkboard-library-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(16, 24, 40, .1);
+}
+.dsh-inkboard-library-body {
+  display: flex; flex-direction: column; align-items: stretch; gap: 8px;
+  width: 100%; min-height: 188px; padding: 16px 16px 14px;
+  border: none; border-radius: 14px; background: transparent; text-align: left; cursor: pointer;
+}
+.dsh-inkboard-library-card strong { font-size: 16px; font-weight: 650; letter-spacing: -.01em; }
+.dsh-inkboard-library-copy {
+  flex: 1; color: #4b5563; font-size: 13px; line-height: 1.55; white-space: pre-wrap;
+  display: -webkit-box; -webkit-line-clamp: 5; -webkit-box-orient: vertical; overflow: hidden;
+}
+.dsh-inkboard-library-card .dsh-inkboard-mention-chip { color: #2b6cb0; }
+.dsh-inkboard-library-body > span { color: #9aa1ab; font-size: 11px; }
+.dsh-inkboard-library-open {
+  position: absolute; top: 8px; right: 8px; z-index: 1;
+  width: 24px; height: 24px; border: none; border-radius: 7px;
+  display: none; align-items: center; justify-content: center;
+  background: #f4f2ee; color: #4b5563; cursor: pointer;
+}
+.dsh-inkboard-library-card:hover .dsh-inkboard-library-open { display: inline-flex; }
+.dsh-inkboard-library-card.is-box { background: #f8fbfe; }
+body[data-ds-dark-theme] .dsh-inkboard-library { background: #1c1b19; }
+body[data-ds-dark-theme] .dsh-inkboard-library-card { background: #262522; border-color: rgba(255,255,255,.06); }
+.dsh-inkboard-tags-panel {
+  width: min(1080px, calc(100vw - 48px)); height: min(760px, calc(100vh - 48px));
+  display: flex; flex-direction: column; border-radius: 16px; overflow: hidden;
+  background: var(--dsw-alias-bg-layer-1); border: 1px solid var(--dsw-alias-border-l1);
+}
+.dsh-inkboard-tags-head, .dsh-inkboard-tags-layout { display: flex; }
+.dsh-inkboard-tags-head { align-items: center; justify-content: space-between; padding: 12px 14px; }
+.dsh-inkboard-tags-layout { min-height: 0; flex: 1; }
+.dsh-inkboard-tags-side, .dsh-inkboard-tags-main { min-width: 0; overflow: auto; padding: 8px 12px 14px; }
+.dsh-inkboard-tags-side { width: 280px; border-right: 1px solid var(--dsw-alias-border-l1); }
+.dsh-inkboard-tags-main-head { display: flex; align-items: baseline; justify-content: space-between; padding: 8px 4px 12px; }
+.dsh-inkboard-tag-table { border-top: 1px solid var(--dsw-alias-border-l1); }
+.dsh-inkboard-tag-table-head, .dsh-inkboard-tag-card {
+  display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(160px, .8fr); gap: 12px;
+  width: 100%; align-items: center; border: none; border-bottom: 1px solid var(--dsw-alias-border-l1);
+  border-radius: 0; background: transparent; text-align: left;
+}
+.dsh-inkboard-tag-table-head { padding: 8px 10px; color: var(--dsw-alias-label-secondary); font-size: 12px; }
+.dsh-inkboard-tag-card { padding: 11px 10px; font-size: 14px; }
+.dsh-inkboard-tag-card:hover { background: var(--dsw-alias-bg-layer-2); }
+.dsh-inkboard-tags-main { flex: 1; }
+.dsh-inkboard-tag-group { margin: 8px 0; }
+.dsh-inkboard-tag-group-name { display: flex; justify-content: space-between; font-size: 12px; color: var(--dsw-alias-label-secondary); }
+.dsh-inkboard-tag-mini { border: none; background: transparent; color: inherit; cursor: pointer; }
+.dsh-inkboard-tag-card {
+  display: flex; flex-direction: column; align-items: flex-start; gap: 2px;
+  width: 100%; margin-bottom: 6px; padding: 8px 10px; text-align: left;
+}
+.dsh-inkboard-tag-empty { padding: 8px; color: var(--dsw-alias-label-secondary); font-size: 12px; }
+
+.dsh-inkboard-card-body.is-empty { color: var(--dsw-alias-label-tertiary); cursor: text; }
 .dsh-inkboard-question-mark {
   position: absolute; top: 6px; right: 6px; z-index: 2;
   width: 18px; height: 18px; border: none; border-radius: 999px; padding: 0;
@@ -12688,9 +13447,9 @@ body[data-ds-dark-theme] .dsh-inkboard-card[data-color="gray"] {
 .dsh-inkboard-body-read .dsh-inkboard-line-grip { pointer-events: auto; }
 .dsh-inkboard-inspector-body:focus-within .dsh-inkboard-body-read { display: none; }
 .dsh-inkboard-inspector.is-wide {
-  position: absolute; top: 0; right: 0; bottom: 0; z-index: 8;
-  flex: none; width: min(760px, calc(100% - 48px));
-  box-shadow: -16px 0 40px -24px rgba(16, 24, 40, .35);
+  position: absolute; inset: 12px; z-index: 8;
+  flex: none; width: auto; border: 1px solid var(--dsw-alias-border-l1); border-radius: 16px;
+  box-shadow: 0 18px 48px rgba(16, 24, 40, .18);
 }
 .dsh-inkboard-inspector {
   box-sizing: border-box;
@@ -12778,6 +13537,13 @@ body[data-ds-dark-theme] .dsh-inkboard-card[data-color="gray"] {
 }
 .dsh-inkboard-inspector .dsh-inkboard-input::placeholder,
 .dsh-inkboard-inspector .dsh-inkboard-textarea::placeholder {
+  color: var(--dsw-alias-label-secondary);
+  opacity: .7;
+}
+.dsh-inkboard-inspector .dsh-inkboard-textarea.is-inspector-body::placeholder {
+  color: transparent;
+}
+.dsh-inkboard-inspector-body:focus-within .dsh-inkboard-textarea.is-inspector-body::placeholder {
   color: var(--dsw-alias-label-secondary);
   opacity: .7;
 }

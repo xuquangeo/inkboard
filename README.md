@@ -69,6 +69,7 @@ AI 时代，深度思考比多收集答案更重要。智慧白板是一块用�
 ## Changelog
 
 - The toolbar's **更新记录 / Changelog** button slides a right-side drawer over the canvas, with **已更新 / Shipped** and **待更新 / Planned** tabs. Each entry has a date, status, and short notes.
+- 1.0.60（2026-12-05）：工具栏「标签」单独打开管理页，可新建、分组并跳回卡片。卡片库把卡片和卡片盒分开并标出数量。停在卡片正文上可拖出一行，生成新卡片，原来那一行变成蓝色引用。详情由卡片右上角按钮打开。
 - 1.0.59（2026-12-05）：截图后可直接 Command+V。没选中卡片时，图落到画面中央的新卡片。打开白板不再因贴图改动变成空白。
 - 1.0.57（2026-12-04）：Chrome 摘录只收链接、选中文字和几句要点，存进指定白板。
 - 1.0.56（2026-12-03）：工具栏「给 Codex」复制当前白板指令，可贴进 Codex 或 Grok Build。

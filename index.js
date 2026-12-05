@@ -282,7 +282,49 @@ function sanitizeLibrary(raw) {
 }
 
 /** Rebuild one card from untrusted input. */
-function sanitizeCard(raw, fallbackId) {
+function sanitizeTagGroups(raw) {
+  if (!Array.isArray(raw)) return []
+  const groups = []
+  const groupIds = new Set()
+  const names = new Set()
+  const tags = []
+  const tagIds = new Set()
+  for (const item of raw.slice(0, 200)) {
+    const input = objectOf(item)
+    if (input === null) continue
+    const id = idOf(input.id, '')
+    const name = textOf(input.name, 40).trim()
+    if (id === '' || name === '' || groupIds.has(id) || names.has(name)) continue
+    groupIds.add(id)
+    names.add(name)
+    groups.push({ id, name })
+  }
+  for (const item of raw.slice(0, 400)) {
+    const input = objectOf(item)
+    if (input === null || !Array.isArray(input.tags)) continue
+    for (const tag of input.tags.slice(0, 80)) {
+      const value = objectOf(tag)
+      if (value === null) continue
+      const id = idOf(value.id, '')
+      const name = textOf(value.name, 40).trim()
+      const key = name.toLocaleLowerCase()
+      if (id === '' || name === '' || tagIds.has(id) || names.has(key)) continue
+      tagIds.add(id)
+      names.add(key)
+      tags.push({ id, name, groupId: groupIds.has(value.groupId) ? value.groupId : '' })
+    }
+  }
+  return [
+    ...groups.map((group) => ({ ...group, tags: tags.filter((tag) => tag.groupId === group.id) })),
+    ...(tags.some((tag) => tag.groupId === '') ? [{ id: '', name: '', tags: tags.filter((tag) => tag.groupId === '') }] : []),
+  ]
+}
+
+function knownTagIds(groups) {
+  return new Set(groups.flatMap((group) => group.tags.map((tag) => tag.id)))
+}
+
+function sanitizeCard(raw, fallbackId, tagIds = new Set()) {
   const input = objectOf(raw)
   if (input === null) return null
   const kind = input.kind === 'board' ? 'board' : input.kind === 'shape' ? 'shape' : 'note'
@@ -307,6 +349,7 @@ function sanitizeCard(raw, fallbackId) {
       ? Array.from(new Set(input.mentions.filter((id) => typeof id === 'string' && id.length <= 80).slice(0, 100)))
       : [],
     images: kind === 'shape' ? [] : sanitizeImages(input.images).slice(0, kind === 'board' ? 1 : MAX_CARD_IMAGES),
+    tags: kind === 'shape' ? [] : Array.from(new Set((Array.isArray(input.tags) ? input.tags : []).filter((id) => tagIds.has(id)))).slice(0, 12),
     ...sanitizeMeta(input, kind),
   }
 }
@@ -372,13 +415,13 @@ function sanitizeGroups(raw, cardIds) {
 }
 
 /** Rebuild one whiteboard, keeping only edges whose ends survive. */
-function sanitizeBoard(raw, fallbackId) {
+function sanitizeBoard(raw, fallbackId, tagIds = new Set()) {
   const input = objectOf(raw)
   if (input === null) return null
   const cards = []
   const usedCards = new Set()
   for (const item of Array.isArray(input.cards) ? input.cards.slice(0, 1_000) : []) {
-    const card = sanitizeCard(item, randomUUID())
+    const card = sanitizeCard(item, randomUUID(), tagIds)
     if (card === null || usedCards.has(card.id)) continue
     usedCards.add(card.id)
     cards.push(card)
@@ -450,10 +493,12 @@ function sanitizeStrokes(raw) {
 export function sanitizeDocument(raw) {
   const input = objectOf(raw)
   if (input === null || input.version !== 1 || !Array.isArray(input.boards)) return null
+  const tagGroups = sanitizeTagGroups(input.tagGroups)
+  const tagIds = knownTagIds(tagGroups)
   const boards = []
   const usedBoards = new Set()
   for (const item of input.boards.slice(0, MAX_BOARDS)) {
-    const board = sanitizeBoard(item, randomUUID())
+    const board = sanitizeBoard(item, randomUUID(), tagIds)
     if (board === null || usedBoards.has(board.id)) continue
     usedBoards.add(board.id)
     boards.push(board)
@@ -545,6 +590,7 @@ export function sanitizeDocument(raw) {
     updatedAt: Math.max(0, finiteOf(input.updatedAt, 0)),
     activeBoardId,
     modelLibrary: sanitizeLibrary(input.modelLibrary),
+    tagGroups,
     boards,
   }
 }

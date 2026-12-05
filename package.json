@@ -1,8 +1,8 @@
 {
   "name": "@local/dsh-inkboard",
-  "version": "1.0.59-rc5.1",
+  "version": "1.0.60-rc5.1",
   "type": "module",
-  "description": "适配 DeepSeek Harness 0.2.2-rc.5。原作者：全意 AI 出海 · 徐泉。1.0.59 修复贴图改动导致白板打开空白。",
+  "description": "适配 DeepSeek Harness 0.2.2-rc.5。原作者：全意 AI 出海 · 徐泉。1.0.60 增加标签、卡片库，以及从卡片拖出一行。",
   "author": "全意 AI 出海 · 徐泉",
   "license": "CC-BY-4.0",
   "engines": {
