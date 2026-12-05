@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "智慧白板摘录",
+  "version": "1.0.0",
+  "description": "把当前网页收成一两张卡片，存进智慧白板。",
+  "action": {
+    "default_title": "摘到智慧白板",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon16.png",
+      "32": "icon32.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icon16.png",
+    "32": "icon32.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "permissions": ["activeTab", "scripting", "nativeMessaging", "storage"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAwZtYp25puuOkrSEtWe0Ep05P2CmqAoZFA2/IcdBEXeZmH32I4SziSuMvC28JQD70u+FxaaSBEXIDrpOegWhgrx+KuTFSPOfMM0qNKsBVOnb0Mg9ROYU4qYxRNm1P1urv+js0yPH9HVSqXHRNKCB2flTSyWf3+ZiQGufVRgO+GY5Gk/pO1z61zBiS5LP4TqjpVsi4oSweIjDUK/yEE5BI6Hj3f/cU24p61AQEgBRIfvRsQ5AZcZ8gK/ULDfVDO/aeCVVzWEHrDf/301wE2Nb+XxM5AI5YhatLngV1fi2H9eeDFw9Ll5vYNDE3bBtDL3gyIFYJdzR6RFMMcL4NW3mCsQIDAQAB"
+}

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>摘到智慧白板</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main>
+    <header>
+      <p class="mark">智慧白板</p>
+      <h1>摘到知识库</h1>
+    </header>
+    <p id="status" class="status" role="status">正在读这一页…</p>
+    <section id="page" hidden>
+      <h2 id="page-title"></h2>
+      <p id="page-url"></p>
+      <p id="page-note" class="note"></p>
+    </section>
+    <section id="cards" hidden>
+      <h2>这次收成</h2>
+      <div id="card-list"></div>
+    </section>
+    <form id="save-form" hidden>
+      <label for="board">存到</label>
+      <select id="board" name="board" required></select>
+      <button id="save" type="submit">存入这块白板</button>
+    </form>
+    <p id="error" class="error" role="alert" hidden></p>
+  </main>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

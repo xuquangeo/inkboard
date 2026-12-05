@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Wisdom board",
+    "description": "By 全意 AI 出海 · 徐泉. A freeform card-box whiteboard: the first screen is the box canvas; right-click empty space to create a box, boxes show their inner card titles and colors as chips, can be recolored and resized by dragging a corner like cards, and open on a second click for their own canvas. Boxes can contain further nested boxes for depth. Cards also support right-click creation, inline typing, drag-to-connect, colors, and @-mentions with backlinks across boards. The Shapes toolbar inserts rectangles, squares, circles, and triangles that drag, resize, recolor, and connect like cards. Data lives in inkboard/boards.json under the DSH home (default ~/.dsh/inkboard/boards.json). The outer toolbar also imports historical boards and nested whiteboards from the local Heptabase database. The bottom-right voice assistant transcribes locally and moves, connects or recolors cards and boxes; ambiguous requests use the current model with undo. Card details open in a collapsible right-side panel."
+  }
+}

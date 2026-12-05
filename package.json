@@ -1,0 +1,48 @@
+{
+  "name": "@local/dsh-inkboard",
+  "version": "1.0.59-rc5.1",
+  "type": "module",
+  "description": "适配 DeepSeek Harness 0.2.2-rc.5。原作者：全意 AI 出海 · 徐泉。1.0.59 修复贴图改动导致白板打开空白。",
+  "author": "全意 AI 出海 · 徐泉",
+  "license": "CC-BY-4.0",
+  "engines": {
+    "dsh": "0.2.2-rc.5"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./mcp": "./mcp/server.js",
+    "./cli": "./bin/inkboard.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "bin",
+    "lib",
+    "mcp",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE.md",
+    "docs"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-sidebar-right"
+      ]
+    }
+  },
+  "bin": {
+    "inkboard": "./bin/inkboard.js"
+  }
+}

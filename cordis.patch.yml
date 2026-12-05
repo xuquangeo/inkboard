@@ -1,0 +1,3 @@
+- insert:
+    - id: inkboard
+      name: '@local/dsh-inkboard'
